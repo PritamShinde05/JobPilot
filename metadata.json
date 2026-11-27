@@ -1,0 +1,6 @@
+{
+  "name": "JobPilot",
+  "description": "Personal Job Aggregator and AI Resume Optimizer that pulls openings from company career pages and job boards into a unified feed and tailors your resume to pass ATS checks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
